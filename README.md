@@ -25,7 +25,7 @@ Ce script en Lua permet la création interactive de personnages pour des environ
 3.  Exécuter la commande suivante :
 
 ```bash
-lua scriptageprenomnom.lua
+lua scriptageprenom.lua
 ```
 ## Exemple 
 
