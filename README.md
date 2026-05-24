@@ -20,7 +20,7 @@ Ce script en Lua permet la création interactive de personnages pour des environ
 
 ## Installation et Exécution
 
-1.  Cloner ou télécharger le script source : `scriptageprenomnom.lua`.
+1.  Cloner ou télécharger le script source : `scriptageprenom.lua`.
 2.  Ouvrir un terminal dans le répertoire du fichier.
 3.  Exécuter la commande suivante :
 
